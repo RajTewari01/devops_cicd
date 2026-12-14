@@ -1,0 +1,7 @@
+# Websites monitored by UptimeWatch (one URL per line; blank lines and # comments are ignored)
+https://www.google.com
+https://github.com
+https://httpbin.org/status/200
+https://example.com
+https://httpbin.org/status/503
+https://nonexistent-uptimewatch-check.invalid
