@@ -2878,5 +2878,53 @@
     "status_code": null,
     "response_ms": 12.7,
     "error": "ConnectionError"
+  },
+  {
+    "timestamp": "2026-12-30T09:10:28Z",
+    "site": "https://www.google.com",
+    "status": "UP",
+    "status_code": 200,
+    "response_ms": 82.9,
+    "error": null
+  },
+  {
+    "timestamp": "2026-12-30T09:10:28Z",
+    "site": "https://github.com",
+    "status": "UP",
+    "status_code": 200,
+    "response_ms": 18.2,
+    "error": null
+  },
+  {
+    "timestamp": "2026-12-30T09:10:28Z",
+    "site": "https://httpbin.org/status/200",
+    "status": "UP",
+    "status_code": 200,
+    "response_ms": 235.3,
+    "error": null
+  },
+  {
+    "timestamp": "2026-12-30T09:10:28Z",
+    "site": "https://example.com",
+    "status": "UP",
+    "status_code": 200,
+    "response_ms": 31.9,
+    "error": null
+  },
+  {
+    "timestamp": "2026-12-30T09:10:28Z",
+    "site": "https://httpbin.org/status/503",
+    "status": "DOWN",
+    "status_code": 503,
+    "response_ms": 201.3,
+    "error": "HTTP 503"
+  },
+  {
+    "timestamp": "2026-12-30T09:10:29Z",
+    "site": "https://nonexistent-uptimewatch-check.invalid",
+    "status": "DOWN",
+    "status_code": null,
+    "response_ms": 16.6,
+    "error": "ConnectionError"
   }
 ]
